@@ -3,3 +3,5 @@ venv/
 __pycache__/ 
 logs/
 *.csv
+test_files/
+organize_history.json
