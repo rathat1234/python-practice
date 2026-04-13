@@ -5,3 +5,18 @@ logs/
 *.csv
 test_files/
 organize_history.json
+# OpenCV 테스트 이미지
+test_*.jpg
+opencv_test.py
+# OpenCV 생성 파일
+basic_*.jpg
+sample_*.jpg
+test_*.jpg
+gradient_*.jpg
+color_converted/
+processed_*.jpg
+interpolation_*.jpg
+editor_*.jpg
+color_wheel_*.jpg
+*_edited.jpg
+result.jpg
