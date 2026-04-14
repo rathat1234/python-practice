@@ -118,3 +118,64 @@
 - 명령행 이미지 뷰어 완성
 
 
+## 📂 Week 2 Day 6 프로젝트 (필터링)
+
+### 13. color_detector.py
+- HSV 색상 범위 기반 객체 검출
+- 9가지 주요 색상 검출
+- 색상 팔레트 생성
+- HSV 색상 선택 도구
+
+### 14. blur_filters.py
+- Gaussian, Median, Bilateral, Average Blur
+- 노이즈 추가 및 제거
+- 블러 품질 측정
+- 보간 방법 비교
+
+### 15. edge_detector.py
+- Sobel, Laplacian, Canny 엣지 검출
+- 샤프닝 및 Unsharp Mask
+- Auto Canny (자동 임계값)
+- 엣지 오버레이
+
+### 16. histogram_analyzer.py
+- 히스토그램 계산 및 시각화
+- 히스토그램 평활화
+- CLAHE
+- 밝기 분석
+
+### 17. morphology_ops.py
+- Erosion, Dilation
+- Opening, Closing
+- Morphological Gradient
+- 노이즈 제거
+
+### 18. filter_app.py ⭐⭐
+- **종합 이미지 필터 애플리케이션**
+- 10+ 필터 지원
+- 필터 체인 (연속 적용)
+- 히스토리 & 되돌리기
+- 원본 비교 기능
+- 사용법:
+```bash
+  python filter_app.py [이미지파일]
+  
+  # 명령어 예시
+  blur gaussian 7
+  sharpen 1.5
+  edge canny 50 150
+  clahe 3.0
+  compare
+  save result.jpg
+```
+
+## 📅 개발 기록
+
+### 2026.04.15 (Week 2 Day 6)
+- 색상 기반 객체 검출 (HSV)
+- 블러링 필터 (Gaussian, Median, Bilateral)
+- 엣지 검출 (Sobel, Canny)
+- 히스토그램 평활화 & CLAHE
+- 모폴로지 연산
+- 종합 필터 앱 완성
+
