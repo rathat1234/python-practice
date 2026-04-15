@@ -47,3 +47,20 @@ eroded_*.jpg
 text_*.jpg
 *_filtered.jpg
 comparison.jpg
+# 변환 생성 파일
+affine_*.jpg
+perspective_*.jpg
+test_document*.jpg
+test_extreme*.jpg
+test_rotated*.jpg
+
+# 윤곽선 생성 파일
+contour_*.jpg
+test_shapes*.jpg
+features_*.jpg
+
+# 도형 분류
+shapes_*.jpg
+
+# 문서 스캐너
+document_*.jpg

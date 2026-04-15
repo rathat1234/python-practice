@@ -169,13 +169,60 @@
   save result.jpg
 ```
 
+## 📂 Week 2 Day 6 프로젝트 (기하학적 변환 & 윤곽선)
+
+### 19. affine_transform.py
+- Affine 변환 (이동, 회전, 크기, 전단, 반사)
+- 3점 기반 변환
+- 조합 변환
+
+### 20. perspective_transform.py
+- Perspective 변환 (4점 기반)
+- 자동 크기 계산
+- 조감도 (Bird's Eye View)
+- 점 정렬 알고리즘
+
+### 21. contour_detector.py
+- 윤곽선 검출 (Threshold, Canny 기반)
+- 윤곽선 그리기
+- 윤곽선 속성 (면적, 둘레, 중심)
+- 윤곽선 근사 (approxPolyDP)
+- 검색 모드 비교
+
+### 22. contour_features.py
+- 바운딩 박스 (일반/회전)
+- 최소 외접원/타원
+- 볼록 껍질
+- 모멘트
+- Extent, Solidity
+
+### 23. shape_classifier.py
+- 도형 분류 (삼각형, 사각형, 오각형, 육각형, 원)
+- 꼭짓점 개수 기반 분류
+- Circularity 계산
+- 도형별 통계
+
+### 24. document_scanner.py ⭐
+- **문서 스캐너**
+- 문서 경계 자동 검출
+- Perspective 변환으로 정면화
+- 문서 향상 (CLAHE)
+- 전후 비교
+
+### 25. shape_detector_app.py ⭐
+- **종합 도형 검출 애플리케이션**
+- 자동 도형 검출 및 분류
+- 특징 분석 및 표시
+- 통계 출력
+
 ## 📅 개발 기록
 
 ### 2026.04.15 (Week 2 Day 6)
-- 색상 기반 객체 검출 (HSV)
-- 블러링 필터 (Gaussian, Median, Bilateral)
-- 엣지 검출 (Sobel, Canny)
-- 히스토그램 평활화 & CLAHE
-- 모폴로지 연산
-- 종합 필터 앱 완성
+- Affine 변환 (이동, 회전, 크기, 전단, 반사)
+- Perspective 변환 (원근)
+- 윤곽선 검출 (findContours)
+- 윤곽선 특징 (바운딩, 모멘트)
+- 도형 인식 및 분류
+- 문서 스캐너 완성
+- 도형 검출기 완성
 
