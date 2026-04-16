@@ -226,3 +226,51 @@
 - 문서 스캐너 완성
 - 도형 검출기 완성
 
+## 📂 Week 2 Day 7 프로젝트 (템플릿 매칭 & 특징 검출)
+
+### 26. template_matcher.py
+- 템플릿 매칭 기초
+- 6가지 매칭 방법
+- 결과 맵 시각화
+
+### 27. multi_template_matcher.py
+- 다중 객체 검출
+- NMS (Non-Maximum Suppression)
+- 다중 스케일 매칭
+
+### 28. corner_detector.py
+- Harris Corner
+- Shi-Tomasi Corner
+- 서브픽셀 정확도
+
+### 29. feature_detector.py
+- SIFT 특징점
+- ORB 특징점
+- 키포인트 시각화
+
+### 30. feature_matcher.py
+- Brute-Force 매칭
+- Lowe's ratio test
+- 호모그래피 추정
+
+### 31. object_finder_app.py ⭐
+- 객체 찾기 애플리케이션
+- 템플릿 기반 검색
+- NMS 적용
+
+### 32. image_matcher_app.py ⭐
+- 이미지 매칭 애플리케이션
+- 특징점 매칭
+- 객체 인식
+
+## 📅 개발 기록
+
+### 2026.04.16 (Week 2 Day 7)
+- 템플릿 매칭
+- 다중 객체 검출 & NMS
+- 코너 검출
+- SIFT/ORB 특징점
+- 특징 매칭
+- 객체 찾기 앱
+- 이미지 매칭 앱
+

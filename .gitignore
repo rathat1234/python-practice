@@ -64,3 +64,20 @@ shapes_*.jpg
 
 # 문서 스캐너
 document_*.jpg
+
+# 매칭 생성 파일
+test_scene.jpg
+template_*.jpg
+match_*.jpg
+multi_*.jpg
+corner_*.jpg
+harris_*.jpg
+shi_*.jpg
+feature_*.jpg
+sift_*.jpg
+orb_*.jpg
+object*.jpg
+scene_match.jpg
+homography_*.jpg
+image_matcher_*.jpg
+object_finder_*.jpg
