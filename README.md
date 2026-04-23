@@ -274,3 +274,33 @@
 - 객체 찾기 앱
 - 이미지 매칭 앱
 
+
+## 🎥 비디오 처리 (Day 14)
+
+### VideoCapture 기초
+- 웹캠 입력
+- 비디오 파일 재생
+- 비디오 녹화
+- FPS 제어
+- 키보드 입력
+
+### 실시간 처리
+- 실시간 필터 (6종)
+- 색상 추적
+- 모션 감지
+
+### 실시간 문서 스캔
+- 웹캠 문서 검출
+- 자동 캡처
+- 다중 페이지
+- 안정화
+
+### 고급 기능
+- 배경 제거 (MOG2)
+- 광학 흐름 (Lucas-Kanade)
+
+### 예제 파일
+- `video_basics.py` - VideoCapture 기초
+- `realtime_filters.py` - 실시간 필터
+- `realtime_scanner.py` - 실시간 문서 스캐너
+- `advanced_video.py` - 고급 비디오 기능
