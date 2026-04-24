@@ -304,3 +304,34 @@
 - `realtime_filters.py` - 실시간 필터
 - `realtime_scanner.py` - 실시간 문서 스캐너
 - `advanced_video.py` - 고급 비디오 기능
+
+## 🌄 이미지 스티칭 & 파노라마 (Day 15)
+
+### 특징 매칭 심화
+- SIFT vs ORB 비교
+- Lowe's ratio test
+- RANSAC 호모그래피
+- 인라이어/아웃라이어
+
+### 이미지 스티칭
+- OpenCV Stitcher 클래스
+- 수동 스티칭 구현
+- 2개 이미지 결합
+- 호모그래피 변환
+
+### 파노라마 생성
+- 다중 이미지 스티칭
+- 순차 결합
+- 자동 크롭
+- 블렌딩
+
+### 실시간 파노라마
+- 웹캠 캡처
+- 다중 프레임
+- 실시간 스티칭
+
+### 예제 파일
+- `feature_matching_advanced.py` - 특징 매칭 심화
+- `stitching_basics.py` - 스티칭 기초
+- `panorama_generator.py` - 파노라마 생성기
+- `realtime_panorama.py` - 실시간 파노라마
